@@ -1,5 +1,5 @@
 {
-  "name": "@sg60/sanity-rich-date-input",
+  "name": "@samgreening/sanity-rich-date-input-fork",
   "version": "3.0.6",
   "description": "A timezone-aware datetime type and input component for Sanity Studio",
   "keywords": [
